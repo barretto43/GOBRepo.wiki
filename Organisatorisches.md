@@ -1,0 +1,1 @@
+Marzell und Niedrist sind beim schreiben des Grundgerüsts für die Latex Datei. Bald könnt ihr sie euch von meinem Repo holen.
